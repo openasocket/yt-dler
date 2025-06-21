@@ -1,5 +1,23 @@
 # YouTube Downloader & Encoder (yt-dler)
 
+## 🌈 Vibes
+
+![Isaac Asimov Internet Quote](assets/asimov-computer.jpg)
+
+This entire project was **100% vibe coded** - a testament to the raw creative energy that flows when developers embrace the aesthetic of retro computing and the pure joy of building something meaningful. Every line of code, every feature, and every design decision was infused with the nostalgic essence of computing's golden age.
+
+**🎆 Dedicated with infinite respect to the honorable Zachary Hanif 🎆**  
+*A visionary who understands that the best code isn't just functional - it's got soul.*
+
+![VIBE CODE - Synthwave Logo](assets/vibe-code-logo.png)
+
+---
+
+*"Now remember, kids, the internet is serious business." - Isaac Asimov (probably)*  
+*But sometimes... sometimes you just gotta vibe. 🌊*
+
+---
+
 A powerful Rust-based application for downloading and encoding YouTube videos with both command-line and graphical user interfaces.
 
 ## 🎯 Project Status
@@ -395,21 +413,33 @@ yt-dler automatically detects and uses hardware acceleration when available:
 - Use `#[derive(Debug)]` for custom types
 - Prefer `Result<T, E>` over panics
 
-## 🌈 Vibes
+## License
 
-![Isaac Asimov Internet Quote](assets/asimov-computer.jpg)
+This project is licensed under the MIT License - see the LICENSE file for details.
 
-This entire project was **100% vibe coded** - a testament to the raw creative energy that flows when developers embrace the aesthetic of retro computing and the pure joy of building something meaningful. Every line of code, every feature, and every design decision was infused with the nostalgic essence of computing's golden age.
+## Acknowledgments
 
-**🎆 Dedicated with infinite respect to the honorable Zachary Hanif 🎆**  
-*A visionary who understands that the best code isn't just functional - it's got soul.*
+- **yt-dlp**: Powerful YouTube video downloader and successor to youtube-dl
+- **FFmpeg**: Comprehensive multimedia processing framework
+- **egui**: Immediate mode GUI framework for Rust
+- **Rust Community**: Excellent ecosystem, tools, and documentation
+- **Tokio**: Asynchronous runtime for Rust
 
-![VIBE CODE - Synthwave Logo](assets/vibe-code-logo.png)
+## Troubleshooting
 
----
+### Build Issues
 
-*"Now remember, kids, the internet is serious business." - Isaac Asimov (probably)*  
-*But sometimes... sometimes you just gotta vibe. 🌊*
+1. **Rust version**: Ensure Rust 1.70+ is installed
+2. **Dependencies**: Update with `cargo update`
+3. **Clean build**: Try `cargo clean && cargo build`
+
+### Runtime Issues
+
+1. **Check dependencies**: `./target/release/yt-dler-cli --check-deps`
+2. **Verify URLs**: Test with provided example URLs
+3. **Check permissions**: Ensure write access to output directory
+4. **Free space**: Verify sufficient disk space (adaptive encoding uses more space)
+5. **Hardware accel**: Check if GPU drivers are properly installed
 
 ## Changelog
 
@@ -441,31 +471,3 @@ This entire project was **100% vibe coded** - a testament to the raw creative en
 - 🔧 Improved download success rate with better client spoofing
 - 🔧 Added adaptive encoding that preserves source video quality
 - 🔧 Updated default behavior to automatically use best practices
-
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## Acknowledgments
-
-- **yt-dlp**: Powerful YouTube video downloader and successor to youtube-dl
-- **FFmpeg**: Comprehensive multimedia processing framework
-- **egui**: Immediate mode GUI framework for Rust
-- **Rust Community**: Excellent ecosystem, tools, and documentation
-- **Tokio**: Asynchronous runtime for Rust
-
-## Troubleshooting
-
-### Build Issues
-
-1. **Rust version**: Ensure Rust 1.70+ is installed
-2. **Dependencies**: Update with `cargo update`
-3. **Clean build**: Try `cargo clean && cargo build`
-
-### Runtime Issues
-
-1. **Check dependencies**: `./target/release/yt-dler-cli --check-deps`
-2. **Verify URLs**: Test with provided example URLs
-3. **Check permissions**: Ensure write access to output directory
-4. **Free space**: Verify sufficient disk space (adaptive encoding uses more space)
-5. **Hardware accel**: Check if GPU drivers are properly installed
